@@ -1229,12 +1229,13 @@
   {
     "appId": "3259780",
     "name": "FINAL FANTASY RESONANCE",
-    "date": "2026-12-03",
+    "build": "24250053",
+    "date": "2026-07-17",
     "depots": [
       {
         "appId": "3259780",
         "depotId": "3259781",
-        "manifestId": "6469733502837574012"
+        "manifestId": "4382455441785374673"
       }
     ]
   },
