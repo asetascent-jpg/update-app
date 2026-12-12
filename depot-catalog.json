@@ -1225,5 +1225,68 @@
         "manifestId": "8329114521995004621"
       }
     ]
+  },
+  {
+    "appId": "3259780",
+    "name": "FINAL FANTASY RESONANCE",
+    "date": "2026-12-03",
+    "depots": [
+      {
+        "appId": "3259780",
+        "depotId": "3259781",
+        "manifestId": "6469733502837574012"
+      }
+    ]
+  },
+  {
+    "appId": "4078430",
+    "name": "STAR WARS: Galactic Racer™",
+    "build": "26133805",
+    "date": "2026-10-19",
+    "depots": [
+      {
+        "appId": "4078430",
+        "depotId": "4078431",
+        "manifestId": "2758459333337832979"
+      }
+    ]
+  },
+  {
+    "appId": "2679460",
+    "name": "Metaphor: ReFantazio",
+    "build": "18330018",
+    "date": "2025-05-03",
+    "depots": [
+      {
+        "appId": "2679460",
+        "depotId": "2679461",
+        "manifestId": "1417753434076416786"
+      },
+      {
+        "appId": "2924400",
+        "depotId": "2924400",
+        "manifestId": "8468482355859270207"
+      },
+      {
+        "appId": "2924410",
+        "depotId": "2924410",
+        "manifestId": "1675665214669305266"
+      },
+      {
+        "appId": "2924420",
+        "depotId": "2924420",
+        "manifestId": "6621481143717332374"
+      },
+      {
+        "appId": "2924440",
+        "depotId": "2924440",
+        "manifestId": "8554757429954255931"
+      },
+      {
+        "appId": "2924470",
+        "depotId": "2924470",
+        "manifestId": "5807167524975752183"
+      }
+    ]
   }
 ]
