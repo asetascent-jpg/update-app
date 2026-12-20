@@ -1293,6 +1293,7 @@
   {
     "appId": "2288340",
     "name": "ACE COMBAT 8: WINGS OF THEVE",
+    "build": "26581806",
     "date": "2026-12-20",
     "depots": [
       {
@@ -1304,6 +1305,19 @@
         "appId": "2288340",
         "depotId": "3635880",
         "manifestId": "4345338250405797126"
+      }
+    ]
+  },
+  {
+    "appId": "287700",
+    "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+    "build": "24176213",
+    "date": "2026-12-20",
+    "depots": [
+      {
+        "appId": "287700",
+        "depotId": "287701",
+        "manifestId": "1506669297791974057"
       }
     ]
   }
