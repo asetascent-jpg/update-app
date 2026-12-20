@@ -1416,5 +1416,18 @@
         "manifestId": "6082831898246119726"
       }
     ]
+  },
+  {
+    "appId": "1875830",
+    "name": "Shin Megami Tensei V: Vengeance",
+    "build": "17140961",
+    "date": "2026-12-20",
+    "depots": [
+      {
+        "appId": "1875830",
+        "depotId": "1875831",
+        "manifestId": "8413283349420914473"
+      }
+    ]
   }
 ]
