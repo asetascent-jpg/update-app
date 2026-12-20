@@ -1429,5 +1429,18 @@
         "manifestId": "8413283349420914473"
       }
     ]
+  },
+  {
+    "appId": "1602010",
+    "name": "Persona 4 Arena Ultimax",
+    "build": "9549348",
+    "date": "2026-12-20",
+    "depots": [
+      {
+        "appId": "1602010",
+        "depotId": "1602011",
+        "manifestId": "1100331402471448369"
+      }
+    ]
   }
 ]
