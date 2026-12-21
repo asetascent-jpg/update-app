@@ -1,40 +1,5 @@
 [
   {
-    "appId": "3764200",
-    "name": "Resident Evil Requiem",
-    "build": "22277314",
-    "date": "2026-03-13",
-    "sizeBytes": "84525384481",
-    "downloadBytes": "82620449744",
-    "depots": [
-      {
-        "appId": "3764200",
-        "depotId": "3764201",
-        "manifestId": "9166256367562763038"
-      },
-      {
-        "appId": "3764200",
-        "depotId": "3764203",
-        "manifestId": "651754783565368360"
-      },
-      {
-        "appId": "3764200",
-        "depotId": "3990820",
-        "manifestId": "509708311968316285"
-      },
-      {
-        "appId": "3764200",
-        "depotId": "3990800",
-        "manifestId": "9181787779883827112"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "3514306556860204959"
-      }
-    ]
-  },
-  {
     "appId": "3768760",
     "name": "007 First Light",
     "build": "23388781",
@@ -55,62 +20,96 @@
     ]
   },
   {
-    "appId": "3230400",
-    "name": "Madden NFL 26",
-    "build": "21196045",
-    "date": "2026-01-07",
-    "sizeBytes": "70204348216",
-    "downloadBytes": "63795019296",
+    "appId": "2288340",
+    "name": "ACE COMBAT 8: WINGS OF THEVE",
+    "build": "26581806",
+    "date": "2026-12-20",
     "depots": [
       {
-        "appId": "3230400",
-        "depotId": "3230401",
-        "manifestId": "4881713258846070142"
+        "appId": "2288340",
+        "depotId": "2288341",
+        "manifestId": "7162974206582074897"
       },
       {
-        "appId": "3230400",
-        "depotId": "3230402",
-        "manifestId": "237619931957030602"
-      },
-      {
-        "appId": "1172380",
-        "depotId": "3340991",
-        "manifestId": "8830543676991346476"
-      },
-      {
-        "appId": "1238810",
-        "depotId": "3893181",
-        "manifestId": "4252712144093811296"
+        "appId": "2288340",
+        "depotId": "3635880",
+        "manifestId": "4345338250405797126"
       }
     ]
   },
   {
-    "appId": "3357650",
-    "name": "PRAGMATA",
-    "build": "22357085",
-    "date": "2026-04-15",
-    "sizeBytes": "36362998331",
-    "downloadBytes": "35876587216",
+    "appId": "3751950",
+    "name": "Assassin's Creed Black Flag Resynced",
+    "build": "24424450",
+    "date": "2026-08-04",
     "depots": [
       {
-        "appId": "3357650",
-        "depotId": "3357651",
-        "manifestId": "2417499809052404547"
+        "appId": "3751950",
+        "depotId": "3751951",
+        "manifestId": "4397710407098141927"
       },
       {
-        "appId": "3357650",
-        "depotId": "3859920",
-        "manifestId": "4731286747379700304"
-      },
-      {
-        "appId": "3357650",
-        "depotId": "3859930",
-        "manifestId": "6714427611547107917"
+        "appId": "1716750",
+        "depotId": "1716751",
+        "manifestId": "8936186649444731600"
       },
       {
         "appId": "570",
         "depotId": "228989",
-        "manifestId": "3514306556860204959"
+        "manifestId": "5753583882400741046"
+      }
+    ]
+  },
+  {
+    "appId": "3035570",
+    "name": "Assassin's Creed Mirage",
+    "build": "21164535",
+    "date": "2026-12-20",
+    "depots": [
+      {
+        "appId": "3035570",
+        "depotId": "3035571",
+        "manifestId": "7701461256988246108"
+      },
+      {
+        "appId": "3035570",
+        "depotId": "3035572",
+        "manifestId": "3845134517469659789"
+      },
+      {
+        "appId": "3035570",
+        "depotId": "3035573",
+        "manifestId": "5351335579227766358"
+      },
+      {
+        "appId": "3035570",
+        "depotId": "3035574",
+        "manifestId": "2148555373227341127"
+      },
+      {
+        "appId": "3035570",
+        "depotId": "3035575",
+        "manifestId": "123013753023180286"
+      },
+      {
+        "appId": "3035570",
+        "depotId": "3035576",
+        "manifestId": "694653800485836473"
+      },
+      {
+        "appId": "3035570",
+        "depotId": "3035577",
+        "manifestId": "2250655009717463561"
+      },
+      {
+        "appId": "3035570",
+        "depotId": "3035578",
+        "manifestId": "7298492144403511848"
+      },
+      {
+        "appId": "3035570",
+        "depotId": "3035579",
+        "manifestId": "5211244630068237437"
       }
     ]
   },
@@ -141,498 +140,6 @@
         "appId": "570",
         "depotId": "228989",
         "manifestId": "550968249685141759"
-      }
-    ]
-  },
-  {
-    "appId": "2215200",
-    "name": "LEGO® Batman™: Legacy of the Dark Knight",
-    "build": "23314029",
-    "date": "2026-05-21",
-    "sizeBytes": "43419115059",
-    "downloadBytes": "41895716400",
-    "depots": [
-      {
-        "appId": "2215200",
-        "depotId": "2215201",
-        "manifestId": "8744395932724193069"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "3514306556860204959"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "1829726630299308803"
-      }
-    ]
-  },
-  {
-    "appId": "2483190",
-    "name": "Forza Horizon 6",
-    "build": "24241019",
-    "date": "2026-07-20",
-    "depots": [
-      {
-        "appId": "2483190",
-        "depotId": "2483191",
-        "manifestId": "4699035931366716177"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "5753583882400741046"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
-      }
-    ]
-  },
-  {
-    "appId": "1941540",
-    "name": "Mafia: The Old Country",
-    "build": "20951841",
-    "date": "2025-12-04",
-    "depots": [
-      {
-        "appId": "1941540",
-        "depotId": "1941541",
-        "manifestId": "3121778726057603637"
-      },
-      {
-        "appId": "10",
-        "depotId": "228988",
-        "manifestId": "6645201662696499616"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
-      },
-      {
-        "appId": "2720",
-        "depotId": "229002",
-        "manifestId": "7260605429366465749"
-      }
-    ]
-  },
-  {
-    "appId": "3321460",
-    "name": "Crimson Desert Enhanced",
-    "build": "24236217",
-    "date": "2026-07-16",
-    "depots": [
-      {
-        "appId": "3321460",
-        "depotId": "3321461",
-        "manifestId": "3181503578355214830"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "5753583882400741046"
-      }
-    ]
-  },
-  {
-    "appId": "2680010",
-    "name": "The First Berserker: Khazan",
-    "build": "22579715",
-    "date": "2026-04-01",
-    "depots": [
-      {
-        "appId": "2680010",
-        "depotId": "2680011",
-        "manifestId": "6765731590953570327"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "3514306556860204959"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
-      }
-    ]
-  },
-  {
-    "appId": "3751950",
-    "name": "Assassin's Creed Black Flag Resynced",
-    "build": "24424450",
-    "date": "2026-08-04",
-    "depots": [
-      {
-        "appId": "3751950",
-        "depotId": "3751951",
-        "manifestId": "4397710407098141927"
-      },
-      {
-        "appId": "1716750",
-        "depotId": "1716751",
-        "manifestId": "8936186649444731600"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "5753583882400741046"
-      }
-    ]
-  },
-  {
-    "appId": "2638890",
-    "name": "Onimusha: Way of the Sword",
-    "build": "24769601",
-    "date": "2026-09-02",
-    "depots": [
-      {
-        "appId": "2638890",
-        "depotId": "2638891",
-        "manifestId": "5940078787069851749"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3932690",
-        "manifestId": "2538750768099769850"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935590",
-        "manifestId": "1614209865751367010"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935610",
-        "manifestId": "3639640272087483898"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935620",
-        "manifestId": "9072135417618014548"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935630",
-        "manifestId": "849292827146697774"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935640",
-        "manifestId": "7869318232535607947"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935650",
-        "manifestId": "2139237229059626757"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935660",
-        "manifestId": "6690501137643375729"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935670",
-        "manifestId": "5198353972838508166"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935680",
-        "manifestId": "5668231829930088188"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935710",
-        "manifestId": "3057918296414170091"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935720",
-        "manifestId": "1598997428423100521"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935730",
-        "manifestId": "916022852999675622"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935740",
-        "manifestId": "5614209616409865935"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935750",
-        "manifestId": "8533343859187927331"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935760",
-        "manifestId": "457899910034771138"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935770",
-        "manifestId": "3345379029419501372"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935780",
-        "manifestId": "1905616808444006027"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935790",
-        "manifestId": "2636126909798155901"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935810",
-        "manifestId": "2155604707961816536"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935820",
-        "manifestId": "7604312708712906953"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935830",
-        "manifestId": "6920370433013846765"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935840",
-        "manifestId": "7976919454910969079"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935850",
-        "manifestId": "6864373056384121676"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935860",
-        "manifestId": "6945995526313927417"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935870",
-        "manifestId": "6588324257494555710"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935880",
-        "manifestId": "8349835451433793566"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935890",
-        "manifestId": "6145487992002819353"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935900",
-        "manifestId": "3260421210853169254"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935910",
-        "manifestId": "7410258323585650642"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935920",
-        "manifestId": "5157358855684466589"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935930",
-        "manifestId": "7741265249172355539"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935940",
-        "manifestId": "7625509661294491798"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935950",
-        "manifestId": "8081814177066715408"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935970",
-        "manifestId": "6012162681256043805"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935980",
-        "manifestId": "537289358170141080"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3935990",
-        "manifestId": "2311043180803914860"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3936000",
-        "manifestId": "4475724211867236770"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3936010",
-        "manifestId": "2522431641738825277"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "3936020",
-        "manifestId": "4059330835345272885"
-      },
-      {
-        "appId": "2638890",
-        "depotId": "4053020",
-        "manifestId": "3952155057430317179"
-      },
-      {
-        "appId": "10",
-        "depotId": "228988",
-        "manifestId": "6645201662696499616"
-      }
-    ]
-  },
-  {
-    "appId": "1490890",
-    "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
-    "build": "10714413",
-    "date": "2023-04-20",
-    "depots": [
-      {
-        "appId": "1490890",
-        "depotId": "1490891",
-        "manifestId": "5461881877101609571"
-      },
-      {
-        "appId": "1490890",
-        "depotId": "1490893",
-        "manifestId": "4406597967236367118"
-      },
-      {
-        "appId": "1490890",
-        "depotId": "1490894",
-        "manifestId": "665670508748928184"
-      },
-      {
-        "appId": "1490890",
-        "depotId": "1760470",
-        "manifestId": "5767642543148296618"
-      },
-      {
-        "appId": "1490890",
-        "depotId": "1760480",
-        "manifestId": "6465762976074390043"
-      },
-      {
-        "appId": "1490890",
-        "depotId": "1760490",
-        "manifestId": "6986475018404939476"
-      },
-      {
-        "appId": "1490890",
-        "depotId": "1760500",
-        "manifestId": "5321274851604838008"
-      },
-      {
-        "appId": "1490890",
-        "depotId": "1760470",
-        "manifestId": "5767642543148296618"
-      },
-      {
-        "appId": "1490890",
-        "depotId": "1760480",
-        "manifestId": "6465762976074390043"
-      },
-      {
-        "appId": "1490890",
-        "depotId": "1760490",
-        "manifestId": "6986475018404939476"
-      },
-      {
-        "appId": "1490890",
-        "depotId": "1760500",
-        "manifestId": "5321274851604838008"
-      },
-      {
-        "appId": "1490890",
-        "depotId": "1777140",
-        "manifestId": "7087906368917676089"
-      },
-      {
-        "appId": "10",
-        "depotId": "228988",
-        "manifestId": "6645201662696499616"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
-      }
-    ]
-  },
-  {
-    "appId": "2928600",
-    "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
-    "build": "24561262",
-    "date": "2026-08-18",
-    "depots": [
-      {
-        "appId": "2928600",
-        "depotId": "2928601",
-        "manifestId": "8081071784331207732"
-      },
-      {
-        "appId": "2928600",
-        "depotId": "3653840",
-        "manifestId": "5802061408931620269"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "5753583882400741046"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
-      }
-    ]
-  },
-  {
-    "appId": "3483510",
-    "name": "The Adventures of Elliot: The Millennium Tales",
-    "build": "24232671",
-    "date": "2026-07-24",
-    "depots": [
-      {
-        "appId": "3483510",
-        "depotId": "3483511",
-        "manifestId": "2042765930477868769"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "5753583882400741046"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
       }
     ]
   },
@@ -680,393 +187,15 @@
     ]
   },
   {
-    "appId": "2161700",
-    "name": "Persona 3 Reload",
-    "build": "22672075",
-    "date": "2026-04-14",
+    "appId": "2358720",
+    "name": "Black Myth: Wukong",
+    "build": "21393610",
+    "date": "2026-01-06",
     "depots": [
       {
-        "appId": "2161700",
-        "depotId": "2161701",
-        "manifestId": "8534679793765499772"
-      },
-      {
-        "appId": "2161700",
-        "depotId": "2517301",
-        "manifestId": "3773053318858649709"
-      },
-      {
-        "appId": "2161700",
-        "depotId": "2517311",
-        "manifestId": "1834178036232257674"
-      },
-      {
-        "appId": "10",
-        "depotId": "228988",
-        "manifestId": "6645201662696499616"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "3514306556860204959"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
-      }
-    ]
-  },
-  {
-    "appId": "2751000",
-    "name": "Prince of Persia The Lost Crown",
-    "build": "17528300",
-    "date": "2025-03-10",
-    "depots": [
-      {
-        "appId": "2751000",
-        "depotId": "2751001",
-        "manifestId": "4409492711677428505"
-      },
-      {
-        "appId": "10",
-        "depotId": "228988",
-        "manifestId": "6645201662696499616"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "550968249685141759"
-      }
-    ]
-  },
-  {
-    "appId": "2842040",
-    "name": "Star Wars Outlaws",
-    "build": "18870567",
-    "date": "2025-06-24",
-    "depots": [
-      {
-        "appId": "2842040",
-        "depotId": "2842041",
-        "manifestId": "5039899775321241999"
-      },
-      {
-        "appId": "2842040",
-        "depotId": "3271130",
-        "manifestId": "3969923851033101926"
-      },
-      {
-        "appId": "2842040",
-        "depotId": "3541390",
-        "manifestId": "6063451016620732592"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "550968249685141759"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
-      }
-    ]
-  },
-  {
-    "appId": "1971870",
-    "name": "Mortal Kombat 1",
-    "build": "17941244",
-    "date": "2025-04-01",
-    "depots": [
-      {
-        "appId": "1971870",
-        "depotId": "1971874",
-        "manifestId": "512005367846038723"
-      },
-      {
-        "appId": "1971870",
-        "depotId": "1971875",
-        "manifestId": "2741683106529194428"
-      },
-      {
-        "appId": "1971870",
-        "depotId": "1971872",
-        "manifestId": "8552604172369068290"
-      },
-      {
-        "appId": "1971870",
-        "depotId": "1971873",
-        "manifestId": "5676539294652549514"
-      },
-      {
-        "appId": "1971870",
-        "depotId": "3168021",
-        "manifestId": "77705186390126398"
-      },
-      {
-        "appId": "1971870",
-        "depotId": "3233541",
-        "manifestId": "9120506324946519517"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "550968249685141759"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
-      }
-    ]
-  },
-  {
-    "appId": "990080",
-    "name": "Hogwarts Legacy",
-    "build": "20773316",
-    "date": "2025-12-03",
-    "depots": [
-      {
-        "appId": "990080",
-        "depotId": "990081",
-        "manifestId": "5198899101792588169"
-      },
-      {
-        "appId": "990080",
-        "depotId": "990082",
-        "manifestId": "7167310505439807086"
-      },
-      {
-        "appId": "10",
-        "depotId": "228988",
-        "manifestId": "6645201662696499616"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "3514306556860204959"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
-      },
-      {
-        "appId": "228980",
-        "depotId": "229005",
-        "manifestId": "7992454656023763365"
-      }
-    ]
-  },
-  {
-    "appId": "1222680",
-    "name": "Need for Speed™ Heat ",
-    "build": "10351341",
-    "date": "2023-01-27",
-    "depots": [
-      {
-        "appId": "1222680",
-        "depotId": "1222681",
-        "manifestId": "4929521867669947405"
-      },
-      {
-        "appId": "1222680",
-        "depotId": "1222682",
-        "manifestId": "4677077573126563900"
-      },
-      {
-        "appId": "228980",
-        "depotId": "228986",
-        "manifestId": "8782296191957114623"
-      },
-      {
-        "appId": "228980",
-        "depotId": "228987",
-        "manifestId": "4302102680580581867"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "1829726630299308803"
-      }
-    ]
-  },
-  {
-    "appId": "1222730",
-    "name": "STAR WARS™: Squadrons",
-    "build": "8101433",
-    "date": "2022-02-10",
-    "depots": [
-      {
-        "appId": "1222730",
-        "depotId": "1222731",
-        "manifestId": "8696728230826026282"
-      },
-      {
-        "appId": "10",
-        "depotId": "228988",
-        "manifestId": "8754764360237113396"
-      }
-    ]
-  },
-  {
-    "appId": "1413480",
-    "name": "Shin Megami Tensei III Nocturne HD Remaster",
-    "build": "20657000",
-    "date": "2025-11-04",
-    "depots": [
-      {
-        "appId": "1413480",
-        "depotId": "1413481",
-        "manifestId": "5372423919211280951"
-      },
-      {
-        "appId": "1413480",
-        "depotId": "1503720",
-        "manifestId": "15720870315723825"
-      },
-      {
-        "appId": "1413480",
-        "depotId": "1502940",
-        "manifestId": "3462989592388237728"
-      },
-      {
-        "appId": "1413480",
-        "depotId": "1502000",
-        "manifestId": "6295352110361622707"
-      },
-      {
-        "appId": "1413480",
-        "depotId": "1497870",
-        "manifestId": "11017624528232689"
-      },
-      {
-        "appId": "1413480",
-        "depotId": "1527660",
-        "manifestId": "21560568377367671"
-      },
-      {
-        "appId": "1413480",
-        "depotId": "1413482",
-        "manifestId": "4154341790232231881"
-      },
-      {
-        "appId": "1413480",
-        "depotId": "1497871",
-        "manifestId": "3916341071174485265"
-      }
-    ]
-  },
-  {
-    "appId": "1817230",
-    "name": "Hi-Fi RUSH",
-    "build": "20567064",
-    "date": "2025-12-04",
-    "depots": [
-      {
-        "appId": "1817230",
-        "depotId": "1817231",
-        "manifestId": "4289256744881784924"
-      },
-      {
-        "appId": "1817230",
-        "depotId": "1817232",
-        "manifestId": "6199582218233338422"
-      },
-      {
-        "appId": "10",
-        "depotId": "228988",
-        "manifestId": "6645201662696499616"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
-      }
-    ]
-  },
-  {
-    "appId": "1506830",
-    "name": "FIFA 22",
-    "build": "10461903",
-    "date": "2023-02-03",
-    "depots": [
-      {
-        "appId": "1506830",
-        "depotId": "1506831",
-        "manifestId": "8249799398330303669"
-      },
-      {
-        "appId": "1506830",
-        "depotId": "1545920",
-        "manifestId": "6528034103685991354"
-      },
-      {
-        "appId": "10",
-        "depotId": "228988",
-        "manifestId": "6645201662696499616"
-      },
-      {
-        "appId": "228980",
-        "depotId": "229003",
-        "manifestId": "8740933542064151477"
-      }
-    ]
-  },
-  {
-    "appId": "3489700",
-    "name": "Stellar Blade™",
-    "build": "19963153",
-    "date": "2025-09-30",
-    "depots": [
-      {
-        "appId": "3489700",
-        "depotId": "3489701",
-        "manifestId": "2747626496734343426"
-      },
-      {
-        "appId": "3489700",
-        "depotId": "3596180",
-        "manifestId": "8344797041293440177"
-      },
-      {
-        "appId": "3489700",
-        "depotId": "3596190",
-        "manifestId": "6588499701851943951"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "3514306556860204959"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
-      }
-    ]
-  },
-  {
-    "appId": "4115450",
-    "name": "Phantom Blade Zero",
-    "build": "26367565",
-    "date": "2026-11-04",
-    "depots": [
-      {
-        "appId": "4115450",
-        "depotId": "4115451",
-        "manifestId": "3746360227235602232"
-      },
-      {
-        "appId": "570",
-        "depotId": "228989",
-        "manifestId": "5753583882400741046"
-      },
-      {
-        "appId": "440",
-        "depotId": "228990",
-        "manifestId": "5087715316087945828"
+        "appId": "2358720",
+        "depotId": "2358721",
+        "manifestId": "8329114521995004621"
       }
     ]
   },
@@ -1210,433 +339,6 @@
         "appId": "2149500",
         "depotId": "2149500",
         "manifestId": "5275158455324708780"
-      }
-    ]
-  },
-  {
-    "appId": "2358720",
-    "name": "Black Myth: Wukong",
-    "build": "21393610",
-    "date": "2026-01-06",
-    "depots": [
-      {
-        "appId": "2358720",
-        "depotId": "2358721",
-        "manifestId": "8329114521995004621"
-      }
-    ]
-  },
-  {
-    "appId": "3259780",
-    "name": "FINAL FANTASY RESONANCE",
-    "build": "24250053",
-    "date": "2026-07-17",
-    "depots": [
-      {
-        "appId": "3259780",
-        "depotId": "3259781",
-        "manifestId": "4382455441785374673"
-      }
-    ]
-  },
-  {
-    "appId": "4078430",
-    "name": "STAR WARS: Galactic Racer™",
-    "build": "26133805",
-    "date": "2026-10-19",
-    "depots": [
-      {
-        "appId": "4078430",
-        "depotId": "4078431",
-        "manifestId": "2758459333337832979"
-      }
-    ]
-  },
-  {
-    "appId": "2679460",
-    "name": "Metaphor: ReFantazio",
-    "build": "18330018",
-    "date": "2025-05-03",
-    "depots": [
-      {
-        "appId": "2679460",
-        "depotId": "2679461",
-        "manifestId": "1417753434076416786"
-      },
-      {
-        "appId": "2924400",
-        "depotId": "2924400",
-        "manifestId": "8468482355859270207"
-      },
-      {
-        "appId": "2924410",
-        "depotId": "2924410",
-        "manifestId": "1675665214669305266"
-      },
-      {
-        "appId": "2924420",
-        "depotId": "2924420",
-        "manifestId": "6621481143717332374"
-      },
-      {
-        "appId": "2924440",
-        "depotId": "2924440",
-        "manifestId": "8554757429954255931"
-      },
-      {
-        "appId": "2924470",
-        "depotId": "2924470",
-        "manifestId": "5807167524975752183"
-      }
-    ]
-  },
-  {
-    "appId": "2288340",
-    "name": "ACE COMBAT 8: WINGS OF THEVE",
-    "build": "26581806",
-    "date": "2026-12-20",
-    "depots": [
-      {
-        "appId": "2288340",
-        "depotId": "2288341",
-        "manifestId": "7162974206582074897"
-      },
-      {
-        "appId": "2288340",
-        "depotId": "3635880",
-        "manifestId": "4345338250405797126"
-      }
-    ]
-  },
-  {
-    "appId": "287700",
-    "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
-    "build": "24176213",
-    "date": "2026-12-20",
-    "depots": [
-      {
-        "appId": "287700",
-        "depotId": "287701",
-        "manifestId": "1506669297791974057"
-      }
-    ]
-  },
-  {
-    "appId": "3035570",
-    "name": "Assassin's Creed Mirage",
-    "build": "21164535",
-    "date": "2026-12-20",
-    "depots": [
-      {
-        "appId": "3035570",
-        "depotId": "3035571",
-        "manifestId": "7701461256988246108"
-      },
-      {
-        "appId": "3035570",
-        "depotId": "3035572",
-        "manifestId": "3845134517469659789"
-      },
-      {
-        "appId": "3035570",
-        "depotId": "3035573",
-        "manifestId": "5351335579227766358"
-      },
-      {
-        "appId": "3035570",
-        "depotId": "3035574",
-        "manifestId": "2148555373227341127"
-      },
-      {
-        "appId": "3035570",
-        "depotId": "3035575",
-        "manifestId": "123013753023180286"
-      },
-      {
-        "appId": "3035570",
-        "depotId": "3035576",
-        "manifestId": "694653800485836473"
-      },
-      {
-        "appId": "3035570",
-        "depotId": "3035577",
-        "manifestId": "2250655009717463561"
-      },
-      {
-        "appId": "3035570",
-        "depotId": "3035578",
-        "manifestId": "7298492144403511848"
-      },
-      {
-        "appId": "3035570",
-        "depotId": "3035579",
-        "manifestId": "5211244630068237437"
-      }
-    ]
-  },
-  {
-    "appId": "1761390",
-    "name": "Hatsune Miku: Project DIVA Mega Mix+",
-    "build": "11004484",
-    "date": "2026-12-20",
-    "depots": [
-      {
-        "appId": "1761390",
-        "depotId": "1761391",
-        "manifestId": "4232859259494611954"
-      },
-      {
-        "appId": "1761390",
-        "depotId": "1761393",
-        "manifestId": "54992195187667300"
-      },
-      {
-        "appId": "1761390",
-        "depotId": "1761392",
-        "manifestId": "2790283740545487649"
-      },
-      {
-        "appId": "1761390",
-        "depotId": "1761394",
-        "manifestId": "4280363553513963279"
-      },
-      {
-        "appId": "1761390",
-        "depotId": "1887030",
-        "manifestId": "3785652973440637976"
-      },
-      {
-        "appId": "1761390",
-        "depotId": "1887031",
-        "manifestId": "5494193333052898626"
-      },
-      {
-        "appId": "1761390",
-        "depotId": "1887032",
-        "manifestId": "6082831898246119726"
-      }
-    ]
-  },
-  {
-    "appId": "1875830",
-    "name": "Shin Megami Tensei V: Vengeance",
-    "build": "17140961",
-    "date": "2026-12-20",
-    "depots": [
-      {
-        "appId": "1875830",
-        "depotId": "1875831",
-        "manifestId": "8413283349420914473"
-      }
-    ]
-  },
-  {
-    "appId": "1602010",
-    "name": "Persona 4 Arena Ultimax",
-    "build": "9549348",
-    "date": "2026-12-20",
-    "depots": [
-      {
-        "appId": "1602010",
-        "depotId": "1602011",
-        "manifestId": "1100331402471448369"
-      }
-    ]
-  },
-  {
-    "appId": "1113000",
-    "name": "Persona 4 Golden",
-    "build": "10836033",
-    "date": "2026-12-20",
-    "depots": [
-      {
-        "appId": "1113000",
-        "depotId": "1113001",
-        "manifestId": "4737529339202475845"
-      },
-      {
-        "appId": "1113000",
-        "depotId": "1113002",
-        "manifestId": "2520901896865483548"
-      }
-    ]
-  },
-  {
-    "appId": "2000950",
-    "name": "Call of Duty: Modern Warfare (2019)",
-    "build": "14356076",
-    "date": "2024-05-16",
-    "depots": [
-      {
-        "appId": "2000950",
-        "depotId": "2000951",
-        "manifestId": "6017155528019757594"
-      },
-      {
-        "appId": "2000950",
-        "depotId": "2000957",
-        "manifestId": "3882374967017007319"
-      },
-      {
-        "appId": "2000950",
-        "depotId": "2117861",
-        "manifestId": "8741687829932014427"
-      },
-      {
-        "appId": "2000950",
-        "depotId": "2117862",
-        "manifestId": "6866869535381833111"
-      },
-      {
-        "appId": "2000950",
-        "depotId": "2117863",
-        "manifestId": "7199355712798984902"
-      },
-      {
-        "appId": "2000950",
-        "depotId": "2117866",
-        "manifestId": "1199484232891708852"
-      },
-      {
-        "appId": "2000950",
-        "depotId": "2117480",
-        "manifestId": "8956002737476455784"
-      },
-      {
-        "appId": "2000950",
-        "depotId": "2000958",
-        "manifestId": "5944912481176423077"
-      },
-      {
-        "appId": "2000950",
-        "depotId": "2117864",
-        "manifestId": "2173754400129234140"
-      },
-      {
-        "appId": "2000950",
-        "depotId": "2117865",
-        "manifestId": "4538756931166093138"
-      },
-      {
-        "appId": "2000950",
-        "depotId": "2117867",
-        "manifestId": "7795786779968442374"
-      }
-    ]
-  },
-  {
-    "appId": "3595230",
-    "name": "Call of Duty: Modern Warfare II (2022)",
-    "build": "19282068",
-    "date": "2025-07-28",
-    "depots": [
-      {
-        "appId": "3595230",
-        "depotId": "3603196",
-        "manifestId": "2478578705665376566"
-      },
-      {
-        "appId": "3595230",
-        "depotId": "3603197",
-        "manifestId": "3394223495559782177"
-      },
-      {
-        "appId": "3595230",
-        "depotId": "3603198",
-        "manifestId": "8957710439420083405"
-      },
-      {
-        "appId": "3595230",
-        "depotId": "3603215",
-        "manifestId": "5797612927145053079"
-      },
-      {
-        "appId": "3595230",
-        "depotId": "3603216",
-        "manifestId": "6852925740351040045"
-      },
-      {
-        "appId": "3595230",
-        "depotId": "3603217",
-        "manifestId": "6341775747662699633"
-      },
-      {
-        "appId": "3595230",
-        "depotId": "3595232",
-        "manifestId": "6495836662819384127"
-      },
-      {
-        "appId": "3595230",
-        "depotId": "3595233",
-        "manifestId": "1401089134170976246"
-      },
-      {
-        "appId": "3595230",
-        "depotId": "3602840",
-        "manifestId": "5389317900021246171"
-      },
-      {
-        "appId": "3595230",
-        "depotId": "3602849",
-        "manifestId": "495131983024490472"
-      },
-      {
-        "appId": "3595230",
-        "depotId": "3602851",
-        "manifestId": "7419404722380858995"
-      },
-      {
-        "appId": "3595230",
-        "depotId": "3602852",
-        "manifestId": "6171414722143491609"
-      }
-    ]
-  },
-  {
-    "appId": "3595270",
-    "name": "Call of Duty: Modern Warfare III (2023)",
-    "build": "",
-    "date": "2025-07-29 · ~108 GB",
-    "depots": [
-      {
-        "appId": "3595270",
-        "depotId": "3603275",
-        "manifestId": "97812279956230496"
-      },
-      {
-        "appId": "3595270",
-        "depotId": "3603276",
-        "manifestId": "1369588035072732785"
-      },
-      {
-        "appId": "3595270",
-        "depotId": "3603277",
-        "manifestId": "6297716946734525264"
-      },
-      {
-        "appId": "3595270",
-        "depotId": "3603464",
-        "manifestId": "5696464031355307078"
-      },
-      {
-        "appId": "3595270",
-        "depotId": "3603450",
-        "manifestId": "8580219281574796647"
-      },
-      {
-        "appId": "3595270",
-        "depotId": "3595272",
-        "manifestId": "9053682250443204265"
-      },
-      {
-        "appId": "3595270",
-        "depotId": "3595273",
-        "manifestId": "5004507027799148762"
-      },
-      {
-        "appId": "3595270",
-        "depotId": "3603229",
-        "manifestId": "8478402319748958625"
       }
     ]
   },
@@ -1935,6 +637,1407 @@
         "appId": "311210",
         "depotId": "1021462",
         "manifestId": "3227685089751563071"
+      }
+    ]
+  },
+  {
+    "appId": "2000950",
+    "name": "Call of Duty: Modern Warfare (2019)",
+    "build": "14356076",
+    "date": "2024-05-16",
+    "depots": [
+      {
+        "appId": "2000950",
+        "depotId": "2000951",
+        "manifestId": "6017155528019757594"
+      },
+      {
+        "appId": "2000950",
+        "depotId": "2000957",
+        "manifestId": "3882374967017007319"
+      },
+      {
+        "appId": "2000950",
+        "depotId": "2117861",
+        "manifestId": "8741687829932014427"
+      },
+      {
+        "appId": "2000950",
+        "depotId": "2117862",
+        "manifestId": "6866869535381833111"
+      },
+      {
+        "appId": "2000950",
+        "depotId": "2117863",
+        "manifestId": "7199355712798984902"
+      },
+      {
+        "appId": "2000950",
+        "depotId": "2117866",
+        "manifestId": "1199484232891708852"
+      },
+      {
+        "appId": "2000950",
+        "depotId": "2117480",
+        "manifestId": "8956002737476455784"
+      },
+      {
+        "appId": "2000950",
+        "depotId": "2000958",
+        "manifestId": "5944912481176423077"
+      },
+      {
+        "appId": "2000950",
+        "depotId": "2117864",
+        "manifestId": "2173754400129234140"
+      },
+      {
+        "appId": "2000950",
+        "depotId": "2117865",
+        "manifestId": "4538756931166093138"
+      },
+      {
+        "appId": "2000950",
+        "depotId": "2117867",
+        "manifestId": "7795786779968442374"
+      }
+    ]
+  },
+  {
+    "appId": "1938090",
+    "name": "Call of Duty: Modern Warfare 4 (Campaign)",
+    "build": "25909941",
+    "date": "2026-10-13 · ~85 GB",
+    "depots": [
+      {
+        "appId": "1938090",
+        "depotId": "5177109",
+        "manifestId": "5958345040510098253"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5177108",
+        "manifestId": "8098812335376996632"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5177107",
+        "manifestId": "1233200381356639569"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5177106",
+        "manifestId": "8475226365558392549"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5177105",
+        "manifestId": "2982354400087493017"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5177104",
+        "manifestId": "802624739706782912"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5177103",
+        "manifestId": "1616980075717395625"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5177102",
+        "manifestId": "5482855657502014120"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5177101",
+        "manifestId": "4261320322200542677"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5092519",
+        "manifestId": "8509217645188972792"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5092518",
+        "manifestId": "6328140407669677714"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5092517",
+        "manifestId": "3997232816104605178"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5092516",
+        "manifestId": "279455343145859006"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5092515",
+        "manifestId": "762022189765618255"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5092514",
+        "manifestId": "4701190983391364081"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5092513",
+        "manifestId": "3554664427984605091"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5092512",
+        "manifestId": "7475338876935296690"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5092499",
+        "manifestId": "1433662134895097421"
+      },
+      {
+        "appId": "1938090",
+        "depotId": "5092423",
+        "manifestId": "5489189823049042461"
+      }
+    ]
+  },
+  {
+    "appId": "3595230",
+    "name": "Call of Duty: Modern Warfare II (2022)",
+    "build": "19282068",
+    "date": "2025-07-28",
+    "depots": [
+      {
+        "appId": "3595230",
+        "depotId": "3603196",
+        "manifestId": "2478578705665376566"
+      },
+      {
+        "appId": "3595230",
+        "depotId": "3603197",
+        "manifestId": "3394223495559782177"
+      },
+      {
+        "appId": "3595230",
+        "depotId": "3603198",
+        "manifestId": "8957710439420083405"
+      },
+      {
+        "appId": "3595230",
+        "depotId": "3603215",
+        "manifestId": "5797612927145053079"
+      },
+      {
+        "appId": "3595230",
+        "depotId": "3603216",
+        "manifestId": "6852925740351040045"
+      },
+      {
+        "appId": "3595230",
+        "depotId": "3603217",
+        "manifestId": "6341775747662699633"
+      },
+      {
+        "appId": "3595230",
+        "depotId": "3595232",
+        "manifestId": "6495836662819384127"
+      },
+      {
+        "appId": "3595230",
+        "depotId": "3595233",
+        "manifestId": "1401089134170976246"
+      },
+      {
+        "appId": "3595230",
+        "depotId": "3602840",
+        "manifestId": "5389317900021246171"
+      },
+      {
+        "appId": "3595230",
+        "depotId": "3602849",
+        "manifestId": "495131983024490472"
+      },
+      {
+        "appId": "3595230",
+        "depotId": "3602851",
+        "manifestId": "7419404722380858995"
+      },
+      {
+        "appId": "3595230",
+        "depotId": "3602852",
+        "manifestId": "6171414722143491609"
+      }
+    ]
+  },
+  {
+    "appId": "3595270",
+    "name": "Call of Duty: Modern Warfare III (2023)",
+    "build": "",
+    "date": "2025-07-29 · ~108 GB",
+    "depots": [
+      {
+        "appId": "3595270",
+        "depotId": "3603275",
+        "manifestId": "97812279956230496"
+      },
+      {
+        "appId": "3595270",
+        "depotId": "3603276",
+        "manifestId": "1369588035072732785"
+      },
+      {
+        "appId": "3595270",
+        "depotId": "3603277",
+        "manifestId": "6297716946734525264"
+      },
+      {
+        "appId": "3595270",
+        "depotId": "3603464",
+        "manifestId": "5696464031355307078"
+      },
+      {
+        "appId": "3595270",
+        "depotId": "3603450",
+        "manifestId": "8580219281574796647"
+      },
+      {
+        "appId": "3595270",
+        "depotId": "3595272",
+        "manifestId": "9053682250443204265"
+      },
+      {
+        "appId": "3595270",
+        "depotId": "3595273",
+        "manifestId": "5004507027799148762"
+      },
+      {
+        "appId": "3595270",
+        "depotId": "3603229",
+        "manifestId": "8478402319748958625"
+      }
+    ]
+  },
+  {
+    "appId": "3321460",
+    "name": "Crimson Desert Enhanced",
+    "build": "24236217",
+    "date": "2026-07-16",
+    "depots": [
+      {
+        "appId": "3321460",
+        "depotId": "3321461",
+        "manifestId": "3181503578355214830"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "5753583882400741046"
+      }
+    ]
+  },
+  {
+    "appId": "1490890",
+    "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+    "build": "10714413",
+    "date": "2023-04-20",
+    "depots": [
+      {
+        "appId": "1490890",
+        "depotId": "1490891",
+        "manifestId": "5461881877101609571"
+      },
+      {
+        "appId": "1490890",
+        "depotId": "1490893",
+        "manifestId": "4406597967236367118"
+      },
+      {
+        "appId": "1490890",
+        "depotId": "1490894",
+        "manifestId": "665670508748928184"
+      },
+      {
+        "appId": "1490890",
+        "depotId": "1760470",
+        "manifestId": "5767642543148296618"
+      },
+      {
+        "appId": "1490890",
+        "depotId": "1760480",
+        "manifestId": "6465762976074390043"
+      },
+      {
+        "appId": "1490890",
+        "depotId": "1760490",
+        "manifestId": "6986475018404939476"
+      },
+      {
+        "appId": "1490890",
+        "depotId": "1760500",
+        "manifestId": "5321274851604838008"
+      },
+      {
+        "appId": "1490890",
+        "depotId": "1760470",
+        "manifestId": "5767642543148296618"
+      },
+      {
+        "appId": "1490890",
+        "depotId": "1760480",
+        "manifestId": "6465762976074390043"
+      },
+      {
+        "appId": "1490890",
+        "depotId": "1760490",
+        "manifestId": "6986475018404939476"
+      },
+      {
+        "appId": "1490890",
+        "depotId": "1760500",
+        "manifestId": "5321274851604838008"
+      },
+      {
+        "appId": "1490890",
+        "depotId": "1777140",
+        "manifestId": "7087906368917676089"
+      },
+      {
+        "appId": "10",
+        "depotId": "228988",
+        "manifestId": "6645201662696499616"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      }
+    ]
+  },
+  {
+    "appId": "2928600",
+    "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+    "build": "24561262",
+    "date": "2026-08-18",
+    "depots": [
+      {
+        "appId": "2928600",
+        "depotId": "2928601",
+        "manifestId": "8081071784331207732"
+      },
+      {
+        "appId": "2928600",
+        "depotId": "3653840",
+        "manifestId": "5802061408931620269"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "5753583882400741046"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      }
+    ]
+  },
+  {
+    "appId": "1506830",
+    "name": "FIFA 22",
+    "build": "10461903",
+    "date": "2023-02-03",
+    "depots": [
+      {
+        "appId": "1506830",
+        "depotId": "1506831",
+        "manifestId": "8249799398330303669"
+      },
+      {
+        "appId": "1506830",
+        "depotId": "1545920",
+        "manifestId": "6528034103685991354"
+      },
+      {
+        "appId": "10",
+        "depotId": "228988",
+        "manifestId": "6645201662696499616"
+      },
+      {
+        "appId": "228980",
+        "depotId": "229003",
+        "manifestId": "8740933542064151477"
+      }
+    ]
+  },
+  {
+    "appId": "3259780",
+    "name": "FINAL FANTASY RESONANCE",
+    "build": "24250053",
+    "date": "2026-07-17",
+    "depots": [
+      {
+        "appId": "3259780",
+        "depotId": "3259781",
+        "manifestId": "4382455441785374673"
+      }
+    ]
+  },
+  {
+    "appId": "2483190",
+    "name": "Forza Horizon 6",
+    "build": "24241019",
+    "date": "2026-07-20",
+    "depots": [
+      {
+        "appId": "2483190",
+        "depotId": "2483191",
+        "manifestId": "4699035931366716177"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "5753583882400741046"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      }
+    ]
+  },
+  {
+    "appId": "1761390",
+    "name": "Hatsune Miku: Project DIVA Mega Mix+",
+    "build": "11004484",
+    "date": "2026-12-20",
+    "depots": [
+      {
+        "appId": "1761390",
+        "depotId": "1761391",
+        "manifestId": "4232859259494611954"
+      },
+      {
+        "appId": "1761390",
+        "depotId": "1761393",
+        "manifestId": "54992195187667300"
+      },
+      {
+        "appId": "1761390",
+        "depotId": "1761392",
+        "manifestId": "2790283740545487649"
+      },
+      {
+        "appId": "1761390",
+        "depotId": "1761394",
+        "manifestId": "4280363553513963279"
+      },
+      {
+        "appId": "1761390",
+        "depotId": "1887030",
+        "manifestId": "3785652973440637976"
+      },
+      {
+        "appId": "1761390",
+        "depotId": "1887031",
+        "manifestId": "5494193333052898626"
+      },
+      {
+        "appId": "1761390",
+        "depotId": "1887032",
+        "manifestId": "6082831898246119726"
+      }
+    ]
+  },
+  {
+    "appId": "1817230",
+    "name": "Hi-Fi RUSH",
+    "build": "20567064",
+    "date": "2025-12-04",
+    "depots": [
+      {
+        "appId": "1817230",
+        "depotId": "1817231",
+        "manifestId": "4289256744881784924"
+      },
+      {
+        "appId": "1817230",
+        "depotId": "1817232",
+        "manifestId": "6199582218233338422"
+      },
+      {
+        "appId": "10",
+        "depotId": "228988",
+        "manifestId": "6645201662696499616"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      }
+    ]
+  },
+  {
+    "appId": "990080",
+    "name": "Hogwarts Legacy",
+    "build": "20773316",
+    "date": "2025-12-03",
+    "depots": [
+      {
+        "appId": "990080",
+        "depotId": "990081",
+        "manifestId": "5198899101792588169"
+      },
+      {
+        "appId": "990080",
+        "depotId": "990082",
+        "manifestId": "7167310505439807086"
+      },
+      {
+        "appId": "10",
+        "depotId": "228988",
+        "manifestId": "6645201662696499616"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "3514306556860204959"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      },
+      {
+        "appId": "228980",
+        "depotId": "229005",
+        "manifestId": "7992454656023763365"
+      }
+    ]
+  },
+  {
+    "appId": "2215200",
+    "name": "LEGO® Batman™: Legacy of the Dark Knight",
+    "build": "23314029",
+    "date": "2026-05-21",
+    "sizeBytes": "43419115059",
+    "downloadBytes": "41895716400",
+    "depots": [
+      {
+        "appId": "2215200",
+        "depotId": "2215201",
+        "manifestId": "8744395932724193069"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "3514306556860204959"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "1829726630299308803"
+      }
+    ]
+  },
+  {
+    "appId": "3230400",
+    "name": "Madden NFL 26",
+    "build": "21196045",
+    "date": "2026-01-07",
+    "sizeBytes": "70204348216",
+    "downloadBytes": "63795019296",
+    "depots": [
+      {
+        "appId": "3230400",
+        "depotId": "3230401",
+        "manifestId": "4881713258846070142"
+      },
+      {
+        "appId": "3230400",
+        "depotId": "3230402",
+        "manifestId": "237619931957030602"
+      },
+      {
+        "appId": "1172380",
+        "depotId": "3340991",
+        "manifestId": "8830543676991346476"
+      },
+      {
+        "appId": "1238810",
+        "depotId": "3893181",
+        "manifestId": "4252712144093811296"
+      }
+    ]
+  },
+  {
+    "appId": "1941540",
+    "name": "Mafia: The Old Country",
+    "build": "20951841",
+    "date": "2025-12-04",
+    "depots": [
+      {
+        "appId": "1941540",
+        "depotId": "1941541",
+        "manifestId": "3121778726057603637"
+      },
+      {
+        "appId": "10",
+        "depotId": "228988",
+        "manifestId": "6645201662696499616"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      },
+      {
+        "appId": "2720",
+        "depotId": "229002",
+        "manifestId": "7260605429366465749"
+      }
+    ]
+  },
+  {
+    "appId": "287700",
+    "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+    "build": "24176213",
+    "date": "2026-12-20",
+    "depots": [
+      {
+        "appId": "287700",
+        "depotId": "287701",
+        "manifestId": "1506669297791974057"
+      }
+    ]
+  },
+  {
+    "appId": "2679460",
+    "name": "Metaphor: ReFantazio",
+    "build": "18330018",
+    "date": "2025-05-03",
+    "depots": [
+      {
+        "appId": "2679460",
+        "depotId": "2679461",
+        "manifestId": "1417753434076416786"
+      },
+      {
+        "appId": "2924400",
+        "depotId": "2924400",
+        "manifestId": "8468482355859270207"
+      },
+      {
+        "appId": "2924410",
+        "depotId": "2924410",
+        "manifestId": "1675665214669305266"
+      },
+      {
+        "appId": "2924420",
+        "depotId": "2924420",
+        "manifestId": "6621481143717332374"
+      },
+      {
+        "appId": "2924440",
+        "depotId": "2924440",
+        "manifestId": "8554757429954255931"
+      },
+      {
+        "appId": "2924470",
+        "depotId": "2924470",
+        "manifestId": "5807167524975752183"
+      }
+    ]
+  },
+  {
+    "appId": "1971870",
+    "name": "Mortal Kombat 1",
+    "build": "17941244",
+    "date": "2025-04-01",
+    "depots": [
+      {
+        "appId": "1971870",
+        "depotId": "1971874",
+        "manifestId": "512005367846038723"
+      },
+      {
+        "appId": "1971870",
+        "depotId": "1971875",
+        "manifestId": "2741683106529194428"
+      },
+      {
+        "appId": "1971870",
+        "depotId": "1971872",
+        "manifestId": "8552604172369068290"
+      },
+      {
+        "appId": "1971870",
+        "depotId": "1971873",
+        "manifestId": "5676539294652549514"
+      },
+      {
+        "appId": "1971870",
+        "depotId": "3168021",
+        "manifestId": "77705186390126398"
+      },
+      {
+        "appId": "1971870",
+        "depotId": "3233541",
+        "manifestId": "9120506324946519517"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "550968249685141759"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      }
+    ]
+  },
+  {
+    "appId": "1222680",
+    "name": "Need for Speed™ Heat ",
+    "build": "10351341",
+    "date": "2023-01-27",
+    "depots": [
+      {
+        "appId": "1222680",
+        "depotId": "1222681",
+        "manifestId": "4929521867669947405"
+      },
+      {
+        "appId": "1222680",
+        "depotId": "1222682",
+        "manifestId": "4677077573126563900"
+      },
+      {
+        "appId": "228980",
+        "depotId": "228986",
+        "manifestId": "8782296191957114623"
+      },
+      {
+        "appId": "228980",
+        "depotId": "228987",
+        "manifestId": "4302102680580581867"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "1829726630299308803"
+      }
+    ]
+  },
+  {
+    "appId": "2638890",
+    "name": "Onimusha: Way of the Sword",
+    "build": "24769601",
+    "date": "2026-09-02",
+    "depots": [
+      {
+        "appId": "2638890",
+        "depotId": "2638891",
+        "manifestId": "5940078787069851749"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3932690",
+        "manifestId": "2538750768099769850"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935590",
+        "manifestId": "1614209865751367010"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935610",
+        "manifestId": "3639640272087483898"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935620",
+        "manifestId": "9072135417618014548"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935630",
+        "manifestId": "849292827146697774"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935640",
+        "manifestId": "7869318232535607947"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935650",
+        "manifestId": "2139237229059626757"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935660",
+        "manifestId": "6690501137643375729"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935670",
+        "manifestId": "5198353972838508166"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935680",
+        "manifestId": "5668231829930088188"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935710",
+        "manifestId": "3057918296414170091"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935720",
+        "manifestId": "1598997428423100521"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935730",
+        "manifestId": "916022852999675622"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935740",
+        "manifestId": "5614209616409865935"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935750",
+        "manifestId": "8533343859187927331"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935760",
+        "manifestId": "457899910034771138"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935770",
+        "manifestId": "3345379029419501372"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935780",
+        "manifestId": "1905616808444006027"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935790",
+        "manifestId": "2636126909798155901"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935810",
+        "manifestId": "2155604707961816536"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935820",
+        "manifestId": "7604312708712906953"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935830",
+        "manifestId": "6920370433013846765"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935840",
+        "manifestId": "7976919454910969079"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935850",
+        "manifestId": "6864373056384121676"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935860",
+        "manifestId": "6945995526313927417"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935870",
+        "manifestId": "6588324257494555710"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935880",
+        "manifestId": "8349835451433793566"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935890",
+        "manifestId": "6145487992002819353"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935900",
+        "manifestId": "3260421210853169254"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935910",
+        "manifestId": "7410258323585650642"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935920",
+        "manifestId": "5157358855684466589"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935930",
+        "manifestId": "7741265249172355539"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935940",
+        "manifestId": "7625509661294491798"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935950",
+        "manifestId": "8081814177066715408"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935970",
+        "manifestId": "6012162681256043805"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935980",
+        "manifestId": "537289358170141080"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3935990",
+        "manifestId": "2311043180803914860"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3936000",
+        "manifestId": "4475724211867236770"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3936010",
+        "manifestId": "2522431641738825277"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "3936020",
+        "manifestId": "4059330835345272885"
+      },
+      {
+        "appId": "2638890",
+        "depotId": "4053020",
+        "manifestId": "3952155057430317179"
+      },
+      {
+        "appId": "10",
+        "depotId": "228988",
+        "manifestId": "6645201662696499616"
+      }
+    ]
+  },
+  {
+    "appId": "2161700",
+    "name": "Persona 3 Reload",
+    "build": "22672075",
+    "date": "2026-04-14",
+    "depots": [
+      {
+        "appId": "2161700",
+        "depotId": "2161701",
+        "manifestId": "8534679793765499772"
+      },
+      {
+        "appId": "2161700",
+        "depotId": "2517301",
+        "manifestId": "3773053318858649709"
+      },
+      {
+        "appId": "2161700",
+        "depotId": "2517311",
+        "manifestId": "1834178036232257674"
+      },
+      {
+        "appId": "10",
+        "depotId": "228988",
+        "manifestId": "6645201662696499616"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "3514306556860204959"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      }
+    ]
+  },
+  {
+    "appId": "1602010",
+    "name": "Persona 4 Arena Ultimax",
+    "build": "9549348",
+    "date": "2026-12-20",
+    "depots": [
+      {
+        "appId": "1602010",
+        "depotId": "1602011",
+        "manifestId": "1100331402471448369"
+      }
+    ]
+  },
+  {
+    "appId": "1113000",
+    "name": "Persona 4 Golden",
+    "build": "10836033",
+    "date": "2026-12-20",
+    "depots": [
+      {
+        "appId": "1113000",
+        "depotId": "1113001",
+        "manifestId": "4737529339202475845"
+      },
+      {
+        "appId": "1113000",
+        "depotId": "1113002",
+        "manifestId": "2520901896865483548"
+      }
+    ]
+  },
+  {
+    "appId": "4115450",
+    "name": "Phantom Blade Zero",
+    "build": "26367565",
+    "date": "2026-11-04",
+    "depots": [
+      {
+        "appId": "4115450",
+        "depotId": "4115451",
+        "manifestId": "3746360227235602232"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "5753583882400741046"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      }
+    ]
+  },
+  {
+    "appId": "3357650",
+    "name": "PRAGMATA",
+    "build": "22357085",
+    "date": "2026-04-15",
+    "sizeBytes": "36362998331",
+    "downloadBytes": "35876587216",
+    "depots": [
+      {
+        "appId": "3357650",
+        "depotId": "3357651",
+        "manifestId": "2417499809052404547"
+      },
+      {
+        "appId": "3357650",
+        "depotId": "3859920",
+        "manifestId": "4731286747379700304"
+      },
+      {
+        "appId": "3357650",
+        "depotId": "3859930",
+        "manifestId": "6714427611547107917"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "3514306556860204959"
+      }
+    ]
+  },
+  {
+    "appId": "2751000",
+    "name": "Prince of Persia The Lost Crown",
+    "build": "17528300",
+    "date": "2025-03-10",
+    "depots": [
+      {
+        "appId": "2751000",
+        "depotId": "2751001",
+        "manifestId": "4409492711677428505"
+      },
+      {
+        "appId": "10",
+        "depotId": "228988",
+        "manifestId": "6645201662696499616"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "550968249685141759"
+      }
+    ]
+  },
+  {
+    "appId": "3764200",
+    "name": "Resident Evil Requiem",
+    "build": "22277314",
+    "date": "2026-03-13",
+    "sizeBytes": "84525384481",
+    "downloadBytes": "82620449744",
+    "depots": [
+      {
+        "appId": "3764200",
+        "depotId": "3764201",
+        "manifestId": "9166256367562763038"
+      },
+      {
+        "appId": "3764200",
+        "depotId": "3764203",
+        "manifestId": "651754783565368360"
+      },
+      {
+        "appId": "3764200",
+        "depotId": "3990820",
+        "manifestId": "509708311968316285"
+      },
+      {
+        "appId": "3764200",
+        "depotId": "3990800",
+        "manifestId": "9181787779883827112"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "3514306556860204959"
+      }
+    ]
+  },
+  {
+    "appId": "1413480",
+    "name": "Shin Megami Tensei III Nocturne HD Remaster",
+    "build": "20657000",
+    "date": "2025-11-04",
+    "depots": [
+      {
+        "appId": "1413480",
+        "depotId": "1413481",
+        "manifestId": "5372423919211280951"
+      },
+      {
+        "appId": "1413480",
+        "depotId": "1503720",
+        "manifestId": "15720870315723825"
+      },
+      {
+        "appId": "1413480",
+        "depotId": "1502940",
+        "manifestId": "3462989592388237728"
+      },
+      {
+        "appId": "1413480",
+        "depotId": "1502000",
+        "manifestId": "6295352110361622707"
+      },
+      {
+        "appId": "1413480",
+        "depotId": "1497870",
+        "manifestId": "11017624528232689"
+      },
+      {
+        "appId": "1413480",
+        "depotId": "1527660",
+        "manifestId": "21560568377367671"
+      },
+      {
+        "appId": "1413480",
+        "depotId": "1413482",
+        "manifestId": "4154341790232231881"
+      },
+      {
+        "appId": "1413480",
+        "depotId": "1497871",
+        "manifestId": "3916341071174485265"
+      }
+    ]
+  },
+  {
+    "appId": "1875830",
+    "name": "Shin Megami Tensei V: Vengeance",
+    "build": "17140961",
+    "date": "2026-12-20",
+    "depots": [
+      {
+        "appId": "1875830",
+        "depotId": "1875831",
+        "manifestId": "8413283349420914473"
+      }
+    ]
+  },
+  {
+    "appId": "2842040",
+    "name": "Star Wars Outlaws",
+    "build": "18870567",
+    "date": "2025-06-24",
+    "depots": [
+      {
+        "appId": "2842040",
+        "depotId": "2842041",
+        "manifestId": "5039899775321241999"
+      },
+      {
+        "appId": "2842040",
+        "depotId": "3271130",
+        "manifestId": "3969923851033101926"
+      },
+      {
+        "appId": "2842040",
+        "depotId": "3541390",
+        "manifestId": "6063451016620732592"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "550968249685141759"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      }
+    ]
+  },
+  {
+    "appId": "4078430",
+    "name": "STAR WARS: Galactic Racer™",
+    "build": "26133805",
+    "date": "2026-10-19",
+    "depots": [
+      {
+        "appId": "4078430",
+        "depotId": "4078431",
+        "manifestId": "2758459333337832979"
+      }
+    ]
+  },
+  {
+    "appId": "1222730",
+    "name": "STAR WARS™: Squadrons",
+    "build": "8101433",
+    "date": "2022-02-10",
+    "depots": [
+      {
+        "appId": "1222730",
+        "depotId": "1222731",
+        "manifestId": "8696728230826026282"
+      },
+      {
+        "appId": "10",
+        "depotId": "228988",
+        "manifestId": "8754764360237113396"
+      }
+    ]
+  },
+  {
+    "appId": "3489700",
+    "name": "Stellar Blade™",
+    "build": "19963153",
+    "date": "2025-09-30",
+    "depots": [
+      {
+        "appId": "3489700",
+        "depotId": "3489701",
+        "manifestId": "2747626496734343426"
+      },
+      {
+        "appId": "3489700",
+        "depotId": "3596180",
+        "manifestId": "8344797041293440177"
+      },
+      {
+        "appId": "3489700",
+        "depotId": "3596190",
+        "manifestId": "6588499701851943951"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "3514306556860204959"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      }
+    ]
+  },
+  {
+    "appId": "3483510",
+    "name": "The Adventures of Elliot: The Millennium Tales",
+    "build": "24232671",
+    "date": "2026-07-24",
+    "depots": [
+      {
+        "appId": "3483510",
+        "depotId": "3483511",
+        "manifestId": "2042765930477868769"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "5753583882400741046"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
+      }
+    ]
+  },
+  {
+    "appId": "2680010",
+    "name": "The First Berserker: Khazan",
+    "build": "22579715",
+    "date": "2026-04-01",
+    "depots": [
+      {
+        "appId": "2680010",
+        "depotId": "2680011",
+        "manifestId": "6765731590953570327"
+      },
+      {
+        "appId": "570",
+        "depotId": "228989",
+        "manifestId": "3514306556860204959"
+      },
+      {
+        "appId": "440",
+        "depotId": "228990",
+        "manifestId": "5087715316087945828"
       }
     ]
   }
